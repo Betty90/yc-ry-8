@@ -1,0 +1,3 @@
+[submodule "audio-spliter"]
+	path = audio-spliter
+	url = git@github.com:Betty90/audio-spliter.git
